@@ -5,7 +5,7 @@ name = "BookStack"
 description.en = "Platform to create documentation/wiki content"
 description.fr = "Plateforme pour créer du contenu de documentation/wiki"
 
-version = "26.12~ynh1"
+version = "26.12.1~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -61,8 +61,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/BookStackApp/BookStack/archive/refs/tags/v26.12.tar.gz"
-    sha256 = "0abecce65c7c8555c07a2f87fd8450f61fb454e3ebb4b04ca75c5ca35542ae55"
+    url = "https://github.com/BookStackApp/BookStack/archive/refs/tags/v26.12.1.tar.gz"
+    sha256 = "2602da9a92525d83ba5514049c1cfcc45a9a29878cc80f705c60a1a59b60baa1"
     rename = "bookstack.tar.gz"
     autoupdate.strategy = "latest_github_release"
 
